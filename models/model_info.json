@@ -23,7 +23,7 @@
       "π*",
       "sol_dipole_moment_cpcm/D",
       "sol_MW",
-      "sol_planarity_RBF"
+      "sol_planarity_PBF"
     ],
     "training_range": {
       "MW": [
@@ -90,7 +90,7 @@
         18.015,
         338.038
       ],
-      "sol_planarity_RBF": [
+      "sol_planarity_PBF": [
         0.0,
         0.879209
       ]
@@ -146,7 +146,7 @@
       "sol_sigma_max_oh",
       "sol_dipole_moment_cpcm/D",
       "sol_MW",
-      "sol_planarity_RBF"
+      "sol_planarity_PBF"
     ],
     "training_range": {
       "MW": [
@@ -225,7 +225,7 @@
         18.015,
         402.484
       ],
-      "sol_planarity_RBF": [
+      "sol_planarity_PBF": [
         0.0,
         1.326172
       ]
