@@ -1,0 +1,257 @@
+{
+  "A": {
+    "file": "model_A_kamlet_taft.cbm",
+    "description": "Kamlet-Taft descriptors",
+    "target": "ln(gamma) at infinite dilution, COSMO-SAC-2010",
+    "n_solvents": 67,
+    "n_lignins": 273,
+    "n_observations": 18291,
+    "features": [
+      "MW",
+      "H_frac",
+      "G_frac",
+      "S_frac",
+      "beta-O-4_frac",
+      "beta-5_frac",
+      "5-5_frac",
+      "4-O-5_frac",
+      "beta-1_frac",
+      "alpha-O-4_frac",
+      "beta-beta_frac",
+      "α",
+      "β",
+      "π*",
+      "sol_dipole_moment_cpcm/D",
+      "sol_MW",
+      "sol_planarity_RBF"
+    ],
+    "training_range": {
+      "MW": [
+        388.414,
+        9027.3
+      ],
+      "H_frac": [
+        0.0,
+        0.4
+      ],
+      "G_frac": [
+        0.0,
+        1.0
+      ],
+      "S_frac": [
+        0.0,
+        1.0
+      ],
+      "beta-O-4_frac": [
+        0.0,
+        1.0
+      ],
+      "beta-5_frac": [
+        0.0,
+        1.0
+      ],
+      "5-5_frac": [
+        0.0,
+        0.5
+      ],
+      "4-O-5_frac": [
+        0.0,
+        0.666667
+      ],
+      "beta-1_frac": [
+        0.0,
+        0.5
+      ],
+      "alpha-O-4_frac": [
+        0.0,
+        0.5
+      ],
+      "beta-beta_frac": [
+        0.0,
+        1.0
+      ],
+      "α": [
+        -0.079802528,
+        1.96
+      ],
+      "β": [
+        -0.08,
+        1.43
+      ],
+      "π*": [
+        -0.41,
+        1.21
+      ],
+      "sol_dipole_moment_cpcm/D": [
+        0.0,
+        7.69
+      ],
+      "sol_MW": [
+        18.015,
+        338.038
+      ],
+      "sol_planarity_RBF": [
+        0.0,
+        0.879209
+      ]
+    },
+    "parameters": {
+      "iterations": 4500,
+      "depth": 7,
+      "learning_rate": 0.07,
+      "loss_function": "RMSE",
+      "random_seed": 32
+    },
+    "split": {
+      "test_size": 0.2,
+      "random_state": 25
+    },
+    "metrics": {
+      "test": {
+        "R2": 0.9957,
+        "MAE": 0.8053,
+        "RMSE": 1.759
+      },
+      "cv_5fold": {
+        "R2": 0.992,
+        "RMSE": 2.4676,
+        "MAE": 0.9775
+      }
+    }
+  },
+  "B": {
+    "file": "model_B_sigma_profile.cbm",
+    "description": "sigma-profile descriptors",
+    "target": "ln(gamma) at infinite dilution, COSMO-SAC-2010",
+    "n_solvents": 135,
+    "n_lignins": 273,
+    "n_observations": 36855,
+    "features": [
+      "MW",
+      "H_frac",
+      "G_frac",
+      "S_frac",
+      "beta-O-4_frac",
+      "beta-5_frac",
+      "5-5_frac",
+      "4-O-5_frac",
+      "beta-1_frac",
+      "alpha-O-4_frac",
+      "beta-beta_frac",
+      "sol_surf_frac_nhb",
+      "sol_surf_frac_ot",
+      "sol_surf_frac_oh",
+      "sol_sigma_max_nhb",
+      "sol_sigma_max_ot",
+      "sol_sigma_max_oh",
+      "sol_dipole_moment_cpcm/D",
+      "sol_MW",
+      "sol_planarity_RBF"
+    ],
+    "training_range": {
+      "MW": [
+        388.414,
+        9027.3
+      ],
+      "H_frac": [
+        0.0,
+        0.4
+      ],
+      "G_frac": [
+        0.0,
+        1.0
+      ],
+      "S_frac": [
+        0.0,
+        1.0
+      ],
+      "beta-O-4_frac": [
+        0.0,
+        1.0
+      ],
+      "beta-5_frac": [
+        0.0,
+        1.0
+      ],
+      "5-5_frac": [
+        0.0,
+        0.5
+      ],
+      "4-O-5_frac": [
+        0.0,
+        0.666667
+      ],
+      "beta-1_frac": [
+        0.0,
+        0.5
+      ],
+      "alpha-O-4_frac": [
+        0.0,
+        0.5
+      ],
+      "beta-beta_frac": [
+        0.0,
+        1.0
+      ],
+      "sol_surf_frac_nhb": [
+        0.402684,
+        1.0
+      ],
+      "sol_surf_frac_ot": [
+        0.0,
+        0.458089
+      ],
+      "sol_surf_frac_oh": [
+        0.0,
+        0.597316
+      ],
+      "sol_sigma_max_nhb": [
+        -0.01,
+        0.006
+      ],
+      "sol_sigma_max_ot": [
+        -0.025,
+        0.021
+      ],
+      "sol_sigma_max_oh": [
+        -0.025,
+        0.016
+      ],
+      "sol_dipole_moment_cpcm/D": [
+        0.0,
+        8.7697
+      ],
+      "sol_MW": [
+        18.015,
+        402.484
+      ],
+      "sol_planarity_RBF": [
+        0.0,
+        1.326172
+      ]
+    },
+    "parameters": {
+      "iterations": 4500,
+      "depth": 7,
+      "learning_rate": 0.07,
+      "loss_function": "RMSE",
+      "random_seed": 19
+    },
+    "split": {
+      "test_size": 0.2,
+      "random_state": 6
+    },
+    "metrics": {
+      "test": {
+        "R2": 0.9953,
+        "MAE": 0.7343,
+        "RMSE": 1.5489
+      },
+      "cv_5fold": {
+        "R2": 0.9922,
+        "RMSE": 1.996,
+        "MAE": 0.8379
+      }
+    }
+  }
+}
