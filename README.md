@@ -86,7 +86,7 @@ These are the column names used inside the models. The notebook uses shorter nam
 | `sol_sigma_max_nhb`, `sol_sigma_max_oh`, `sol_sigma_max_ot` | B | Peak position (σ, e/Å²) of each part; `-0.025` is used when the part is absent |
 | `sol_dipole_moment_cpcm/D` | A, B | Dipole moment, D |
 | `sol_MW` | A, B | Molar mass, g/mol |
-| `sol_planarity_PBF` | A, B | Plane of best fit (PBF) planarity descriptor; 0 means flat |
+| `sol_planarity_PBF` | A, B | Plane of best fit (PBF) planarity descriptor of the whole molecule, including hydrogen atoms; 0 means flat |
 
 `solvent_descriptors.csv` holds these values for 135 solvents, so solvents in the table can be selected by name.
 
