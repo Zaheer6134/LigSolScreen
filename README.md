@@ -14,9 +14,16 @@ For a given lignin and solvent, the models predict the logarithmic activity coef
 ## Quick start
 
 1. Open the [Colab notebook](https://colab.research.google.com/github/Zaheer6134/LigSolScreen/blob/main/notebook/LigSolScreen.ipynb). Nothing has to be installed on your computer.
-2. Enter the lignin's molecular weight, H/G/S composition and linkage fractions.
-3. Choose solvents by name, or screen the whole solvent table. For several lignins or for new solvents, upload an Excel file.
-4. Run the models and download the predictions as a CSV file.
+2. Choose *Runtime → Run all* to see an example, which ranks DMSO, GVL, benzene and other common solvents for an example lignin.
+3. Choose Model A or Model B from the drop-down list.
+4. Enter the lignin's molecular weight, H/G/S composition and linkage fractions (β-O-4, β-5, 5-5, 4-O-5, β-1, α-O-4, β-β).
+5. Choose the solvents:
+   - by name, from the table of 135 solvents,
+   - with your own descriptor values, typed into the notebook, or
+   - from an Excel file with many solvents. A template is provided.
+6. Rank the solvents, plot the ranking and download the results as a CSV file.
+
+If you give a SMILES code for a solvent, its molar mass and planarity (PBF) are calculated with [RDKit](https://www.rdkit.org). PBF depends on the 3D shape of the molecule. The notebook averages it over 30 conformers, so it can differ from the values in the solvent table, mainly for flexible molecules.
 
 ## Repository contents
 
@@ -59,6 +66,8 @@ Errors are in units of $\ln\gamma^{\infty}$. The test set is a random 20% of the
 The models were trained on 273 lignin structures generated with LigninBuilder (birch, *Miscanthus* and spruce), all with a molar mass below 10,000 g/mol. σ-Profiles come from DFT calculations (Gaussian 16, BP86/TZVP, C-PCM). Activity coefficients come from COSMO-SAC-2010, using the open-source implementation of Bell et al. The training dataset is not part of this repository.
 
 ## Inputs
+
+These are the column names used inside the models. The notebook uses shorter names, such as `5-5`, `β-O-4`, `dipole_moment` and `PBF`.
 
 ### Lignin (both models)
 
