@@ -32,7 +32,7 @@ beta-hydroxy-gamma-butyrolactone,beta-Hydroxy-gamma-butyrolactone,,,,7.3635,102.
 buoac,Butyl acetate,0,0.45,0.46,2.7669,116.16,0.772442,0.915833,0.084167,0,-0.002,0.013,-0.025,"Marcus, Y. The properties of organic liquids that are relevant to their use as solvating solvents. Chem. Soc. Rev. 1993, 22, 409-416, https://doi.org/10.1039/cs9932200409"
 c-hexane,Cyclohexane,0,0,0,0,84.162,0.651042,1,0,0,0,-0.025,-0.025,"Marcus, Y. The properties of organic liquids that are relevant to their use as solvating solvents. Chem. Soc. Rev. 1993, 22, 409-416, https://doi.org/10.1039/cs9932200409"
 carbon-disulphide,Carbon disulfide,0,0.07,0.61,0,76.145,0,1,0,0,0.001,-0.025,-0.025,"Wojeicchowski, J. P.; Abranches, D. O.; Ferreira, A. M.; Mafra, M. R.; Coutinho, J. A. P. Using COSMO-RS to Predict Solvatochromic Parameters for Deep Eutectic Solvents. ACS Sustainable Chem. Eng. 2021, 9 (30), 10240-10249 (Supporting Information), https://doi.org/10.1021/acssuschemeng.1c02621"
-chexo,Cyclohexanone,,,,4.2824,100.161,0.653237,0.897518,0.102482,0,-0.002,0.014,-0.025,
+chexo,Cyclohexanol,,,,4.2824,100.161,0.653237,0.897518,0.102482,0,-0.002,0.014,-0.025,
 citric-acid,Citric acid,,,,2.9307,192.123,0.730154,0.698028,0.114712,0.18726,-0.006,0.011,-0.018,
 coumarin,Coumarin,,,,6.9513,146.145,2.74e-06,0.899815,0.100185,0,0,0.013,-0.025,
 cpme,Cyclopentyl methyl ether,,,,1.6765,100.161,0.627654,0.95433,0.04567,0,-0.001,0.013,-0.025,
@@ -45,7 +45,7 @@ dec,Diethyl carbonate,,,,0.57,118.132,0.514521,0.892403,0.107597,0,-0.004,0.013,
 dfx,Diformylxylose,0,0.82,0.92,1.3512,174.15,0.688727,0.841269,0.158731,0,-0.007,0.012,-0.025,https://doi.org/10.1039/D1GC00641J
 dichloromethane,Dichloromethane,0.13,0.1,0.82,2.2716,84.933,0.377258,1,0,0,0.005,-0.025,-0.025,"Marcus, Y. The properties of organic liquids that are relevant to their use as solvating solvents. Chem. Soc. Rev. 1993, 22, 409-416, https://doi.org/10.1039/cs9932200409"
 diethyl-ether,Diethyl ether,0,0.5,0.2,1.6322,74.123,0.552764,0.946716,0.053284,0,-0.002,0.015,-0.025,https://doi.org/10.1080/22297928.2020.1860124
-dihydrocoumarin,Dihydrocoumarin,,,,5.5015,148.161,0.25355,0.907489,0.092511,0,-0.005,0.012,-0.025,
+dihydrocoumarin,"3,4-Dihydrocoumarin",,,,5.5015,148.161,0.25355,0.907489,0.092511,0,-0.005,0.012,-0.025,
 diisopropyl-ether,Diisopropyl ether,0,0.49,0.27,1.9082,102.177,0.556456,0.961817,0.038183,0,0.001,0.014,-0.025,https://doi.org/10.1007/s00706-011-0639-7
 dimethoxymethane,Dimethoxymethane,,,,3.36,76.095,0.488547,0.874815,0.125185,0,-0.005,0.015,-0.025,
 dlg,Dihydrolevoglucosenone (Cyrene),0,0.61,0.93,5.79,128.127,0.604118,0.843333,0.156667,0,-0.006,0.012,-0.025,https://doi.org/10.1039/C4CC04133J
@@ -77,7 +77,7 @@ glycerol,Glycerol,1.21,0.51,0.62,4.8869,92.094,0.512536,0.745318,0,0.254682,-0.0
 glycerol-carbonate,Glycerol carbonate,,,,6.9733,118.088,0.517581,0.75922,0.143944,0.096836,-0.007,0.012,0.014,
 gvl,gamma-Valerolactone,0,0.6,0.9,6.3171,100.117,0.593509,0.857359,0.142641,0,-0.005,0.013,-0.025,https://doi.org/10.1080/22297928.2020.1860124
 hexafluoroisopropanol,Hexafluoroisopropanol (HFIP),1.96,0,0.65,3.8479,168.036,0.614953,0.877375,0.045478,0.077147,0.003,0.003,-0.019,"Wojeicchowski, J. P.; Abranches, D. O.; Ferreira, A. M.; Mafra, M. R.; Coutinho, J. A. P. Using COSMO-RS to Predict Solvatochromic Parameters for Deep Eutectic Solvents. ACS Sustainable Chem. Eng. 2021, 9 (30), 10240-10249 (Supporting Information), https://doi.org/10.1021/acssuschemeng.1c02621"
-hydroxy-dimethyl-dihydrocoumarin,Hydroxy-dimethyl-dihydrocoumarin,,,,5.3933,192.214,0.592733,0.866105,0.075956,0.057938,-0.004,0.012,0.012,
+hydroxy-dimethyl-dihydrocoumarin,"6-Hydroxy-4,4-dimethyl-3,4-dihydrocoumarin",,,,5.3933,192.214,0.592733,0.866105,0.075956,0.057938,-0.004,0.012,0.012,
 iamoac,Isoamyl acetate,,,,2.5915,130.187,0.610257,0.92138,0.07862,0,-0.002,0.013,-0.025,
 ibmc,Isobutyl methyl carbonate,,,,1.0091,132.159,0.517714,0.847325,0.152675,0,-0.004,0.012,-0.025,
 iproac,Isopropyl acetate,0,0.4,0.5,2.5493,102.133,0.609126,0.904581,0.095419,0,-0.002,0.013,-0.025,https://doi.org/10.1080/22297928.2020.1860124
@@ -111,7 +111,7 @@ p-cymene,p-Cymene,-0.079802528,0.109581877,0.400151112,0.0553,134.222,0.606426,1
 perfluorohexane,Perfluorohexane,0,-0.08,-0.41,0.1984,338.038,0.684533,0.99198,0.00802,0,0.001,0.001,-0.025,"Wojeicchowski, J. P.; Abranches, D. O.; Ferreira, A. M.; Mafra, M. R.; Coutinho, J. A. P. Using COSMO-RS to Predict Solvatochromic Parameters for Deep Eutectic Solvents. ACS Sustainable Chem. Eng. 2021, 9 (30), 10240-10249 (Supporting Information), https://doi.org/10.1021/acssuschemeng.1c02621"
 phenol,Phenol,1.65,0.3,0.72,1.8047,94.113,0.138771,0.9008,0,0.0992,0.006,-0.025,0.012,"Wojeicchowski, J. P.; Abranches, D. O.; Ferreira, A. M.; Mafra, M. R.; Coutinho, J. A. P. Using COSMO-RS to Predict Solvatochromic Parameters for Deep Eutectic Solvents. ACS Sustainable Chem. Eng. 2021, 9 (30), 10240-10249 (Supporting Information), https://doi.org/10.1021/acssuschemeng.1c02621"
 phthalide,Phthalide,,,,7.0837,134.134,0.116482,0.885118,0.114882,0,0.003,0.013,-0.025,
-polarclean,PolarClean,0,0.62,1.21,6.5724,187.239,0.641748,0.889754,0.110246,0,-0.003,0.013,-0.025,https://doi.org/10.1021/acs.chemrev.1c00672
+polarclean,Methyl 5-(dimethylamino)-2-methyl-5-oxopentanoate (PolarClean),0,0.62,1.21,6.5724,187.239,0.641748,0.889754,0.110246,0,-0.003,0.013,-0.025,https://doi.org/10.1021/acs.chemrev.1c00672
 proac,Propyl acetate,0,0.4,0.65,2.4084,102.133,0.504949,0.906693,0.093307,0,-0.002,0.013,-0.025,"Marcus, Y. The properties of organic liquids that are relevant to their use as solvating solvents. Chem. Soc. Rev. 1993, 22, 409-416, https://doi.org/10.1039/cs9932200409"
 propylene-carbonate,Propylene carbonate,0,0.4,0.83,7.4908,102.089,0.480434,0.835364,0.164636,0,-0.007,0.012,-0.025,"Marcus, Y. The properties of organic liquids that are relevant to their use as solvating solvents. Chem. Soc. Rev. 1993, 22, 409-416, https://doi.org/10.1039/cs9932200409"
 pyridine,Pyridine,0,0.64,0.87,3.1021,79.102,3.52e-06,0.926009,0.073991,0,0.003,0.015,-0.025,"Marcus, Y. The properties of organic liquids that are relevant to their use as solvating solvents. Chem. Soc. Rev. 1993, 22, 409-416, https://doi.org/10.1039/cs9932200409"
@@ -121,7 +121,7 @@ steposol,Steposol,,,,4.769,211.349,0.812936,0.952054,0.047946,0,-0.002,0.016,-0.
 sulfolane,Sulfolane,0,0.39,0.98,7.2818,120.173,0.654197,0.814263,0.185737,0,-0.005,0.013,-0.025,"Wojeicchowski, J. P.; Abranches, D. O.; Ferreira, A. M.; Mafra, M. R.; Coutinho, J. A. P. Using COSMO-RS to Predict Solvatochromic Parameters for Deep Eutectic Solvents. ACS Sustainable Chem. Eng. 2021, 9 (30), 10240-10249 (Supporting Information), https://doi.org/10.1021/acssuschemeng.1c02621"
 tame,tert-Amyl methyl ether,,,,1.7935,102.177,0.845869,0.963186,0.036814,0,-0.001,0.01,-0.025,
 tartaric-acid,Tartaric acid,,,,1.9678,150.086,0.682842,0.681288,0.087504,0.231208,-0.001,0.011,-0.013,
-tcb,Trichlorobenzene,,,,1.7402,181.449,8.41e-06,1,0,0,0,-0.025,-0.025,
+tcb,"1,2,4-Trichlorobenzene",,,,1.7402,181.449,8.41e-06,1,0,0,0,-0.025,-0.025,
 tec,Triethyl citrate,,,,4.8841,276.285,0.772493,0.885516,0.091212,0.023272,-0.004,0.012,0.015,
 tep,Triethyl phosphate,0,0.77,0.72,3.3276,182.156,0.652986,0.893445,0.106555,0,-0.004,0.015,-0.025,"Marcus, Y. The properties of organic liquids that are relevant to their use as solvating solvents. Chem. Soc. Rev. 1993, 22, 409-416, https://doi.org/10.1039/cs9932200409"
 tetrachloromethane,Tetrachloromethane,0,0.1,0.28,0.0007,153.823,0.6672,1,0,0,0.002,-0.025,-0.025,"Marcus, Y. The properties of organic liquids that are relevant to their use as solvating solvents. Chem. Soc. Rev. 1993, 22, 409-416, https://doi.org/10.1039/cs9932200409"
