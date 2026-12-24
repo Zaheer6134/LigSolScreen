@@ -47,23 +47,13 @@ Both models are [CatBoost](https://catboost.ai) regressors.
 | | Model A | Model B |
 |---|---|---|
 | Solvent descriptors | Kamlet–Taft α, β, π* | σ-profile surface fractions and peak positions |
-| Lignin models | 273 | 273 |
-| Solvents | 67 | 135 |
-| Observations | 18,291 | 36,855 |
-| Inputs | 17 | 20 |
 | Test R² | 0.9957 | 0.9953 |
 | Test RMSE | 1.759 | 1.549 |
 | Test MAE | 0.805 | 0.734 |
-| 5-fold CV RMSE | 2.468 | 1.996 |
-| 5-fold CV MAE | 0.978 | 0.838 |
 
-Errors are in units of $\ln\gamma^{\infty}$. The test set is a random 20% of the data, and cross-validation was run on the other 80%. The cross-validated errors are the more conservative estimate. The two models were trained on datasets of different size, so their errors do not show by themselves which descriptor set is better.
 
 **Which model should I use?** Model B covers more solvents. Model A needs only Kamlet–Taft parameters, dipole moment, molar mass and planarity, which is convenient for a new solvent. If both are available, compare them.
 
-### Training data
-
-The models were trained on 273 lignin structures generated with LigninBuilder (birch, *Miscanthus* and spruce), all with a molar mass below 10,000 g/mol. σ-Profiles come from DFT calculations (Gaussian 16, BP86/TZVP, C-PCM). Activity coefficients come from COSMO-SAC-2010, using the open-source implementation of Bell et al. The training dataset is not part of this repository.
 
 ## Inputs
 
@@ -88,7 +78,6 @@ These are the column names used inside the models. The notebook uses shorter nam
 | `sol_MW` | A, B | Molar mass, g/mol |
 | `sol_planarity_PBF` | A, B | Plane of best fit (PBF) planarity descriptor of the whole molecule, including hydrogen atoms; 0 means flat |
 
-`solvent_descriptors.csv` holds these values for 135 solvents, so solvents in the table can be selected by name. The column `KT_reference` gives the source of the Kamlet–Taft parameters. Most come from [Marcus (1993)](https://doi.org/10.1039/cs9932200409). Thirteen solvents, such as phenol, sulfolane and nitrobenzene, use the values compiled in the Supporting Information of [Wojeicchowski et al. (2021)](https://doi.org/10.1021/acssuschemeng.1c02621). The values for solketal, 2-methyltetrahydrofuran, *p*-cymene and triacetin were measured in this work with N,N-diethyl-4-nitroaniline, 4-nitroaniline and Reichardt's dye.
 
 ## Use the models in Python
 
@@ -118,13 +107,7 @@ print(model.predict(X))
 
 CatBoost also returns a number when a descriptor is missing. Do not use such a prediction. The notebook leaves these cases empty.
 
-## Limitations
 
-- The models reproduce COSMO-SAC at infinite dilution. They do not predict a measured solubility. Differences from experiment also include the error of COSMO-SAC itself and the effect of finite concentration.
-- In the random split, every lignin and solvent in the test set also occurs in the training set. Expect larger errors for solvents and lignins that the models have not seen.
-- Predictions outside the training ranges in `model_info.json` are extrapolations. The notebook marks them.
-- Hexafluoroisopropanol (HFIP) is an outlier that Model A handles poorly. Use the models with caution for solvents with such unusual properties.
-- The solvent table also contains compounds that are solid at room temperature.
 
 ## Citation
 
