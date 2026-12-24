@@ -7,9 +7,32 @@ Machine-learning models for screening lignin solvents, trained on COSMO-SAC calc
 
 ---
 
-Lignin is an abundant aromatic biopolymer, but its composition, linkages and molecular weight vary between feedstocks, which makes it hard to choose a solvent for it. Experimental solubility data are scarce. LigSolScreen therefore learns from COSMO-SAC calculations instead of experiments.
+% Macros as in the manuscript preamble
+\newcommand{\lngiinfty}{$\ln{\gamma_i^\infty}$}
+\newcommand{\sig}{$\sigma$-profile}
 
-For a given lignin and solvent, the models predict the logarithmic activity coefficient of lignin at infinite dilution, $\ln\gamma^{\infty}$. **A lower (more negative) value means a more favourable lignin–solvent interaction.**
+\section*{LigSolScreen}
+
+Choosing a solvent for lignin is slow and expensive. Lignin differs from one feedstock to another in monolignol composition, interunit linkages and molecular weight, and a solvent that works well for one lignin may not suit another. \textbf{LigSolScreen} is a machine-learning framework that ranks solvents for a lignin of your choice in seconds, so the laboratory work can focus on the best candidates.
+
+For a given lignin and solvent, the framework predicts the logarithmic activity coefficient of lignin at infinite dilution, {\lngiinfty}. A lower (more negative) value means a more favourable lignin--solvent interaction.
+
+\subsection*{Why use LigSolScreen?}
+
+\paragraph{Screen solvents without quantum calculations.}
+Thermodynamic screening with COSMO-type models normally requires a quantum-chemical calculation for every lignin and every solvent. LigSolScreen replaces this step with a trained surrogate. You provide simple descriptors and get a prediction almost instantly. With Model~A you do not need to run any DFT calculation at all.
+
+\paragraph{Screen before you experiment.}
+Evaluate large lists of candidate solvents in one run and exclude clearly unsuitable ones before going to the lab. This reduces the number of experiments, the amount of lignin you consume and the time to a shortlist.
+
+\paragraph{Describe your own lignin.}
+Lignin is not treated as one fixed structure. You specify its molecular weight, S, G and H fractions and interunit linkage fractions, for example from NMR and GPC characterisation. The same solvent can therefore be ranked differently for softwood, hardwood or herbaceous lignin.
+
+\paragraph{Two ways to describe a solvent.}
+\begin{itemize}
+    \item \textbf{Model~A} uses Kamlet--Taft parameters ($\alpha$, $\beta$, $\pi^\ast$) together with the dipole moment, molar mass and a molecular planarity descriptor (PBF). It is the practical choice for solvents with known or measured Kamlet--Taft parameters.
+    \item \textbf{Model~B} uses {\sig} descriptors instead of Kamlet--Taft parameters. It is useful when Kamlet--Taft parameters are not available, and it covers a larger set of solvents.
+\end{itemize}
 
 ## Quick start
 
