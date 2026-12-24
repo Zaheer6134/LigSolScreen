@@ -88,7 +88,7 @@ These are the column names used inside the models. The notebook uses shorter nam
 | `sol_MW` | A, B | Molar mass, g/mol |
 | `sol_planarity_PBF` | A, B | Plane of best fit (PBF) planarity descriptor of the whole molecule, including hydrogen atoms; 0 means flat |
 
-`solvent_descriptors.csv` holds these values for 135 solvents, so solvents in the table can be selected by name. The column `KT_reference` gives the source of the Kamlet–Taft parameters. Most come from [Marcus (1993)](https://doi.org/10.1039/cs9932200409). The values for solketal, 2-methyltetrahydrofuran, *p*-cymene and triacetin were measured in this work with N,N-diethyl-4-nitroaniline, 4-nitroaniline and Reichardt's dye.
+`solvent_descriptors.csv` holds these values for 135 solvents, so solvents in the table can be selected by name. The column `KT_reference` gives the source of the Kamlet–Taft parameters. Most come from [Marcus (1993)](https://doi.org/10.1039/cs9932200409). Thirteen solvents, such as phenol, sulfolane and nitrobenzene, use the values compiled in the Supporting Information of [Wojeicchowski et al. (2021)](https://doi.org/10.1021/acssuschemeng.1c02621). The values for solketal, 2-methyltetrahydrofuran, *p*-cymene and triacetin were measured in this work with N,N-diethyl-4-nitroaniline, 4-nitroaniline and Reichardt's dye.
 
 ## Use the models in Python
 
