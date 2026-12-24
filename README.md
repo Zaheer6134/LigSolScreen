@@ -9,17 +9,17 @@ Machine-learning models for screening lignin solvents, trained on COSMO-SAC calc
 
 Choosing a solvent for lignin is slow and expensive. Lignin differs from one feedstock to another in monolignol composition, interunit linkages and molecular weight, and a solvent that works well for one lignin may not suit another. **LigSolScreen** is a machine-learning framework that ranks solvents for a lignin of your choice in seconds, so the laboratory work can focus on the best candidates.
 
-For a given lignin and solvent, the framework predicts the logarithmic activity coefficient of lignin at infinite dilution, $\ln\gamma_i^{\infty}$. A lower (more negative) value means a more favourable lignin–solvent interaction.
+For a given lignin and solvent, the framework predicts the logarithmic activity coefficient of lignin at infinite dilution ($\ln~\gamma_i^{\infty}$). A lower (more negative) value means a more favourable lignin–solvent interaction.
 
 ## Why use LigSolScreen?
 
 ### Screen solvents without quantum calculations
 
-Thermodynamic screening with COSMO-type models normally requires a quantum-chemical calculation for every lignin and every solvent. LigSolScreen replaces this step with a trained surrogate. You provide simple descriptors and get a prediction almost instantly. With Model A you do not need to run any DFT calculation at all.
+Thermodynamic screening with COSMO-type models normally requires a quantum-chemical calculation for every lignin and every solvent. LigSolScreen replaces this step with a trained surrogate. You provide simple descriptors and get a prediction instantly. With Model A you do not need to run any DFT calculation at all.
 
 ### Screen before you experiment
 
-Evaluate large lists of candidate solvents in one run and exclude clearly unsuitable ones before going to the lab. This reduces the number of experiments, the amount of lignin you consume and the time to a shortlist.
+Evaluate large lists of candidate solvents in one run and exclude clearly unsuitable ones before experiments in lab. This reduces the number of experiments, the amount of lignin you consume and the time to a shortlist.
 
 ### Describe your own lignin
 
@@ -42,7 +42,7 @@ Lignin is not treated as one fixed structure. You specify its molecular weight, 
    - from an Excel file with many solvents. A template is provided.
 6. Rank the solvents, plot the ranking and download the results as a CSV file.
 
-If you give a SMILES code for a solvent, its molar mass and planarity (PBF) are calculated with [RDKit](https://www.rdkit.org). PBF depends on the 3D shape of the molecule. The notebook averages it over 30 conformers, so it can differ from the values in the solvent table, mainly for flexible molecules.
+If you give a SMILES code for a solvent, its molecular weight and planarity (PBF) will be calculated by [RDKit](https://www.rdkit.org).
 
 ## Repository contents
 
@@ -70,7 +70,7 @@ Both models are [CatBoost](https://catboost.ai) regressors.
 | Test RMSE | 1.759 | 1.549 |
 | Test MAE | 0.805 | 0.734 |
 
-**Which model should I use?** Model B covers more solvents. Model A needs only Kamlet–Taft parameters, dipole moment, molar mass and planarity, which is convenient for a new solvent. If both are available, compare them.
+**Which model should I use?** Model B covers more solvents. Model A needs only Kamlet–Taft parameters, dipole moment, molar mass and planarity, which is convenient for a new solvent. 
 
 ## Inputs
 
@@ -91,9 +91,9 @@ These are the column names used inside the models. The notebook uses shorter nam
 | `α`, `β`, `π*` | A | Kamlet–Taft parameters |
 | `sol_surf_frac_nhb`, `sol_surf_frac_oh`, `sol_surf_frac_ot` | B | Surface fractions of the non-hydrogen-bonding, OH and other hydrogen-bonding parts of the σ-profile |
 | `sol_sigma_max_nhb`, `sol_sigma_max_oh`, `sol_sigma_max_ot` | B | Peak position (σ, e/Å²) of each part; `-0.025` is used when the part is absent |
-| `sol_dipole_moment_cpcm/D` | A, B | Dipole moment, D |
+| `sol_dipole_moment` | A, B | Dipole moment |
 | `sol_MW` | A, B | Molar mass, g/mol |
-| `sol_planarity_PBF` | A, B | Plane of best fit (PBF) planarity descriptor of the whole molecule, including hydrogen atoms; 0 means flat |
+| `sol_planarity_PBF` | A, B | Plane of best fit (PBF) planarity descriptor |
 
 ## Use the models in Python
 
@@ -125,8 +125,7 @@ CatBoost also returns a number when a descriptor is missing. Do not use such a p
 
 ## Citation
 
-A manuscript that describes these models is in preparation. The citation will be added here when it is available. Until then, please cite this repository.
-
+A manuscript that describes these models is in preparation. 
 ## License
 
 Released under the [MIT License](LICENSE).
