@@ -28,7 +28,7 @@ Lignin is not treated as one fixed structure. You specify its molecular weight, 
 ### Two ways to describe a solvent
 
 - **Model A** uses Kamlet–Taft parameters (α, β, π*) together with the dipole moment, molar mass and a molecular planarity descriptor (PBF). It is the practical choice for solvents with known or measured Kamlet–Taft parameters.
-- **Model B** uses σ-profile descriptors instead of Kamlet–Taft parameters. It is useful when Kamlet–Taft parameters are not available, and it covers a larger set of solvents.
+- **Model B** uses σ-profile descriptors instead of Kamlet–Taft parameters. For a new solvent, Model B needs its σ-profile. It can be taken from an existing database or calculated by quantum chemistry. The [UCT-CPCM repository](https://github.com/klajmonm/UCT-CPCM) provides σ-profiles, links to larger databases and a description of the calculation procedure.
 
 ## Quick start
 
@@ -110,13 +110,13 @@ from catboost import CatBoostRegressor
 
 info = json.load(open("models/model_info.json", encoding="utf-8"))["B"]
 model = CatBoostRegressor().load_model("models/" + info["file"])
-solvents = pd.read_csv("models/solvent_descriptors.csv", encoding="utf-8-sig").set_index("solvent")
+solvents = pd.read_csv("models/solvent_descriptors.csv", encoding="utf-8-sig").set_index("name_alias")
 
 lignin = {"MW": 2000, "H_frac": 0.0, "G_frac": 0.5, "S_frac": 0.5,
           "beta-O-4_frac": 0.6, "beta-5_frac": 0.1, "5-5_frac": 0.05, "4-O-5_frac": 0.05,
           "beta-1_frac": 0.05, "alpha-O-4_frac": 0.05, "beta-beta_frac": 0.1}
 
-row = {**lignin, **solvents.loc["dmso"].to_dict()}
+row = {**lignin, **solvents.loc["DMSO"].to_dict()}
 X = pd.DataFrame([row])[info["features"]].astype(float)   # keep this column order
 print(model.predict(X))
 ```
